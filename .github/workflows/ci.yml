@@ -1,0 +1,33 @@
+name: CodeSentinel regression
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: [24, 26]
+    steps:
+      - name: Checkout
+        uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: ${{ matrix.node }}
+          package-manager-cache: false
+      - name: Regression tests
+        run: node --test tests/helpers.test.mjs tests/skill.test.mjs tests/audit.test.mjs tests/integration.test.mjs tests/qa.test.mjs tests/benchmark.test.mjs tests/hardening.test.mjs tests/compliance.test.mjs
+      - name: Benchmark core gate
+        run: node benchmarks/run-benchmark.mjs --strict-core

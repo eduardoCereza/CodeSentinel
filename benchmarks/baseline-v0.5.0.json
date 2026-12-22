@@ -1,0 +1,1198 @@
+{
+  "schemaVersion": "1.0",
+  "corpusVersion": "0.5.0",
+  "benchmarkType": "original-static-synthetic-fixtures",
+  "metricUnits": "percent (null when denominator is zero)",
+  "score": {
+    "overall": {
+      "cases": 52,
+      "scored": 52,
+      "TP": 21,
+      "TN": 23,
+      "FP": 3,
+      "FN": 5,
+      "unscored": 0,
+      "precision": 87.5,
+      "recall": 80.77,
+      "specificity": 88.46,
+      "falsePositiveRate": 11.54,
+      "falseNegativeRate": 19.23,
+      "accuracy": 84.62,
+      "f1": 84,
+      "locationAccuracy": 100,
+      "locationChecks": 20
+    },
+    "core": {
+      "cases": 42,
+      "scored": 42,
+      "TP": 21,
+      "TN": 21,
+      "FP": 0,
+      "FN": 0,
+      "unscored": 0,
+      "precision": 100,
+      "recall": 100,
+      "specificity": 100,
+      "falsePositiveRate": 0,
+      "falseNegativeRate": 0,
+      "accuracy": 100,
+      "f1": 100,
+      "locationAccuracy": 100,
+      "locationChecks": 20
+    },
+    "challenge": {
+      "cases": 10,
+      "scored": 10,
+      "TP": 0,
+      "TN": 2,
+      "FP": 3,
+      "FN": 5,
+      "unscored": 0,
+      "precision": 0,
+      "recall": 0,
+      "specificity": 40,
+      "falsePositiveRate": 60,
+      "falseNegativeRate": 100,
+      "accuracy": 20,
+      "f1": 0,
+      "locationAccuracy": null,
+      "locationChecks": 0
+    },
+    "security": {
+      "cases": 30,
+      "scored": 30,
+      "TP": 12,
+      "TN": 14,
+      "FP": 1,
+      "FN": 3,
+      "unscored": 0,
+      "precision": 92.31,
+      "recall": 80,
+      "specificity": 93.33,
+      "falsePositiveRate": 6.67,
+      "falseNegativeRate": 20,
+      "accuracy": 86.67,
+      "f1": 85.71,
+      "locationAccuracy": 100,
+      "locationChecks": 12
+    },
+    "qa": {
+      "cases": 22,
+      "scored": 22,
+      "TP": 9,
+      "TN": 9,
+      "FP": 2,
+      "FN": 2,
+      "unscored": 0,
+      "precision": 81.82,
+      "recall": 81.82,
+      "specificity": 81.82,
+      "falsePositiveRate": 18.18,
+      "falseNegativeRate": 18.18,
+      "accuracy": 81.82,
+      "f1": 81.82,
+      "locationAccuracy": 100,
+      "locationChecks": 8
+    },
+    "byRule": {
+      "CS-AUTH-001": {
+        "cases": 3,
+        "scored": 3,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 1,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 50,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 50,
+        "accuracy": 66.67,
+        "f1": 66.67,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-CFG-001": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-CFG-002": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-CI-001": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-CMD-001": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-DES-001": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-SECRET-001": {
+        "cases": 3,
+        "scored": 3,
+        "TP": 1,
+        "TN": 2,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-SQL-001": {
+        "cases": 3,
+        "scored": 3,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 1,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 50,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 50,
+        "accuracy": 66.67,
+        "f1": 66.67,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-SQL-002": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-TLS-001": {
+        "cases": 3,
+        "scored": 3,
+        "TP": 1,
+        "TN": 1,
+        "FP": 1,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 50,
+        "recall": 100,
+        "specificity": 50,
+        "falsePositiveRate": 50,
+        "falseNegativeRate": 0,
+        "accuracy": 66.67,
+        "f1": 66.67,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-TLS-002": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "CS-TLS-003": {
+        "cases": 4,
+        "scored": 4,
+        "TP": 1,
+        "TN": 2,
+        "FP": 0,
+        "FN": 1,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 50,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 50,
+        "accuracy": 75,
+        "f1": 66.67,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "QA-CODE-001": {
+        "cases": 3,
+        "scored": 3,
+        "TP": 1,
+        "TN": 1,
+        "FP": 1,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 50,
+        "recall": 100,
+        "specificity": 50,
+        "falsePositiveRate": 50,
+        "falseNegativeRate": 0,
+        "accuracy": 66.67,
+        "f1": 66.67,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "QA-CODE-002": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "QA-CODE-003": {
+        "cases": 3,
+        "scored": 3,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 1,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 50,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 50,
+        "accuracy": 66.67,
+        "f1": 66.67,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "QA-CODE-004": {
+        "cases": 3,
+        "scored": 3,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 1,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 50,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 50,
+        "accuracy": 66.67,
+        "f1": 66.67,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "QA-MANIFEST-001": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": null,
+        "locationChecks": 0
+      },
+      "QA-TEST-001": {
+        "cases": 3,
+        "scored": 3,
+        "TP": 1,
+        "TN": 1,
+        "FP": 1,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 50,
+        "recall": 100,
+        "specificity": 50,
+        "falsePositiveRate": 50,
+        "falseNegativeRate": 0,
+        "accuracy": 66.67,
+        "f1": 66.67,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "QA-TEST-002": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "QA-TEST-003": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      },
+      "QA-TEST-004": {
+        "cases": 2,
+        "scored": 2,
+        "TP": 1,
+        "TN": 1,
+        "FP": 0,
+        "FN": 0,
+        "unscored": 0,
+        "precision": 100,
+        "recall": 100,
+        "specificity": 100,
+        "falsePositiveRate": 0,
+        "falseNegativeRate": 0,
+        "accuracy": 100,
+        "f1": 100,
+        "locationAccuracy": 100,
+        "locationChecks": 1
+      }
+    }
+  },
+  "coverage": {
+    "securityCoreRules": 12,
+    "qaCoreRules": 9,
+    "unsupportedProjectLevelChecks": [
+      "QA-COVERAGE-001"
+    ]
+  },
+  "coreGate": "passed",
+  "discrepancies": [
+    "challenge-tls-multiline",
+    "challenge-jwt-variable",
+    "challenge-sql-multiline",
+    "challenge-mutable-multiline",
+    "challenge-python-except-multiline",
+    "challenge-tls-string",
+    "challenge-qa-string",
+    "challenge-focused-string"
+  ],
+  "results": [
+    {
+      "id": "cs-tls-001-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-TLS-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-tls-001-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-TLS-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-tls-002-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-TLS-002",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-tls-002-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-TLS-002",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-tls-003-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-TLS-003",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-tls-003-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-TLS-003",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-auth-001-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-AUTH-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-auth-001-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-AUTH-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-secret-001-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-SECRET-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-secret-001-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-SECRET-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-sql-001-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-SQL-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-sql-001-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-SQL-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-sql-002-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-SQL-002",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-sql-002-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-SQL-002",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-des-001-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-DES-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-des-001-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-DES-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-cmd-001-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-CMD-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-cmd-001-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-CMD-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-cfg-001-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-CFG-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-cfg-001-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-CFG-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-ci-001-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-CI-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-ci-001-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-CI-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-cfg-002-positive",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-CFG-002",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 3,
+      "matchedLocations": [
+        3
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "cs-cfg-002-negative",
+      "band": "core",
+      "domain": "security",
+      "ruleId": "CS-CFG-002",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-test-001-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-TEST-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-test-001-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-TEST-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-test-002-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-TEST-002",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-test-002-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-TEST-002",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-test-003-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-TEST-003",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-test-003-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-TEST-003",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-test-004-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-TEST-004",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-test-004-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-TEST-004",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-code-001-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-CODE-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "qa-code-001-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-CODE-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "qa-code-002-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-CODE-002",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "qa-code-002-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-CODE-002",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "qa-code-003-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-CODE-003",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 1,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "qa-code-003-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-CODE-003",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "qa-code-004-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-CODE-004",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": 2,
+      "matchedLocations": [
+        2
+      ],
+      "lineMatched": true,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "qa-code-004-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-CODE-004",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "qa-manifest-001-positive",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-MANIFEST-001",
+      "expected": "positive",
+      "outcome": "TP",
+      "expectedLine": null,
+      "matchedLocations": [
+        null
+      ],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "qa-manifest-001-negative",
+      "band": "core",
+      "domain": "qa",
+      "ruleId": "QA-MANIFEST-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "challenge-tls-multiline",
+      "band": "challenge",
+      "domain": "security",
+      "ruleId": "CS-TLS-003",
+      "expected": "positive",
+      "outcome": "FN",
+      "expectedLine": 3,
+      "matchedLocations": [],
+      "lineMatched": false,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "challenge-jwt-variable",
+      "band": "challenge",
+      "domain": "security",
+      "ruleId": "CS-AUTH-001",
+      "expected": "positive",
+      "outcome": "FN",
+      "expectedLine": 2,
+      "matchedLocations": [],
+      "lineMatched": false,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "challenge-sql-multiline",
+      "band": "challenge",
+      "domain": "security",
+      "ruleId": "CS-SQL-001",
+      "expected": "positive",
+      "outcome": "FN",
+      "expectedLine": 2,
+      "matchedLocations": [],
+      "lineMatched": false,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "challenge-mutable-multiline",
+      "band": "challenge",
+      "domain": "qa",
+      "ruleId": "QA-CODE-003",
+      "expected": "positive",
+      "outcome": "FN",
+      "expectedLine": 2,
+      "matchedLocations": [],
+      "lineMatched": false,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "challenge-python-except-multiline",
+      "band": "challenge",
+      "domain": "qa",
+      "ruleId": "QA-CODE-004",
+      "expected": "positive",
+      "outcome": "FN",
+      "expectedLine": 4,
+      "matchedLocations": [],
+      "lineMatched": false,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "challenge-tls-string",
+      "band": "challenge",
+      "domain": "security",
+      "ruleId": "CS-TLS-001",
+      "expected": "negative",
+      "outcome": "FP",
+      "expectedLine": null,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "challenge-qa-string",
+      "band": "challenge",
+      "domain": "qa",
+      "ruleId": "QA-CODE-001",
+      "expected": "negative",
+      "outcome": "FP",
+      "expectedLine": null,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": null,
+      "otherFindingRuleIds": [
+        "QA-COVERAGE-001"
+      ]
+    },
+    {
+      "id": "challenge-focused-string",
+      "band": "challenge",
+      "domain": "qa",
+      "ruleId": "QA-TEST-001",
+      "expected": "negative",
+      "outcome": "FP",
+      "expectedLine": null,
+      "matchedLocations": [
+        1
+      ],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "challenge-comment",
+      "band": "challenge",
+      "domain": "security",
+      "ruleId": "CS-TLS-003",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    },
+    {
+      "id": "challenge-placeholder",
+      "band": "challenge",
+      "domain": "security",
+      "ruleId": "CS-SECRET-001",
+      "expected": "negative",
+      "outcome": "TN",
+      "expectedLine": null,
+      "matchedLocations": [],
+      "lineMatched": null,
+      "otherFindingRuleIds": []
+    }
+  ],
+  "limitations": [
+    "Labels describe intended candidate detection, not runtime exploitability, confirmed vulnerabilities or generalization to arbitrary code.",
+    "Core cases are intentionally matched to documented heuristics; challenge cases are separate and include equivalent multiline/indirect patterns and inert strings.",
+    "Only the selected rule and fixture file are scored per case. Other detected rule IDs are listed but not treated as labeled false positives.",
+    "This is not an official OWASP Benchmark score and does not execute vulnerable code, external scanners or project tests."
+  ]
+}

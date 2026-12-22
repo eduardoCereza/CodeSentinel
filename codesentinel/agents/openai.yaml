@@ -1,0 +1,5 @@
+interface:
+  display_name: "CodeSentinel"
+  short_description: "Adaptive QA, security hardening and privacy review"
+  default_prompt: "Use $codesentinel to audit this project and recommend evidence-based fixes without changing files."
+
